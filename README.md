@@ -18,6 +18,8 @@ The project was done with node.js
 
 <img src="images.jpeg" alt="page-home">
 
+🔧 Executar com Docker compose:
+
 
 🔧 Tecnologias utilizadas:
 ------------------
