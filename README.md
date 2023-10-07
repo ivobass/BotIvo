@@ -18,7 +18,8 @@ The project was done with node.js
 
 <img src="images.jpeg" alt="page-home">
 
-🔧 Executar com Docker compose:
+## Sintaxe para executar:
+<pre> docker compose up </pre>
 
 
 🔧 Tecnologias utilizadas:
