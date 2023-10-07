@@ -21,7 +21,7 @@ The project was done with node.js
 ## Sintaxe para executar:
 <pre> docker compose up </pre>
 
-<img src="botivo.png" alt="page-home">
+<img width="300"src="botivo.png" alt="page-home">
 
 🔧 Tecnologias utilizadas:
 ------------------
