@@ -18,8 +18,15 @@ const client = new Client({
         args: [
             '--no-sandbox',
             '--disable-setuid-sandbox',
+	    '--disable-dev-shm-usage',        
+	    '--disable-gpu',
+            '--disable-software-rasterizer',
+            '--disable-features=VizDisplayCompositor',
+            '--disable-extensions',
+            '--disable-blink-features=AutomationControlled',
         ],
     },
+    webCache: false, // Desativar o cache
 });
 
 // Variáveis para a resposta automática
@@ -132,8 +139,6 @@ client.on('message', async message => {
                         'Ivo /info - Informações\n' +
                         'Ivo /music - Música\n' +
                         'Ivo /cyber - Cybersecurity\n' +
-                        'Ivo /pet - IlhaDosPatudos\n' +
-                        'Ivo /adv - Minha esposa, Advogada\n' +
                         'Ivo /web - Cria o teu Website\n' +
                         'Ivo /server - Compra teu Servidor e Dominio\n' +
                         'Ivo /contacts - Contatos e Vcard\n');
@@ -146,12 +151,6 @@ client.on('message', async message => {
                     break;
                 case '/cyber':
                     message.reply('Cybersecurity: https://i2forensicmasters.com');
-                    break;
-                case '/pet':
-                    message.reply('IlhadosPatudos: https://ilhadospatudos.pt');
-                    break;
-                case '/adv':
-                    message.reply('Advogada: https://monicabaptista.pt');
                     break;
                 case '/web':
                     message.reply('Cria teu Website: https://frontweb.pt');

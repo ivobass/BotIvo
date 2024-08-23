@@ -1,14 +1,12 @@
 {
-  "name": "botivo",
+  "name": "whatsapp-bot",
   "version": "1.0.0",
-  "description": "Botivo Bot",
   "main": "botivo.js",
   "scripts": {
     "start": "node botivo.js"
   },
   "dependencies": {
-    "fs": "0.0.1-security",
     "qrcode-terminal": "^0.12.0",
-    "whatsapp-web.js": "https://github.com/Julzk/whatsapp-web.js/tarball/jkr_hotfix_8"
+    "whatsapp-web.js": "^1.25.0"
   }
 }
